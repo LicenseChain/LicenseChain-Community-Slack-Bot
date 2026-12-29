@@ -6,7 +6,7 @@ A self-hosted Slack bot that lets your customers check licenses, find checkout l
 
 - Node.js 24 or later
 - A LicenseChain account on the Pro plan or higher
-- The API key of the app this bot should manage, from the [LicenseChain Dashboard](https://dashboard.licensechain.app)
+- A bot API key for the app this bot should manage. On the [API Keys](https://dashboard.licensechain.app/api-keys) page of the LicenseChain Dashboard, choose the app under **Bot API key** and select **Create bot key**
 
 ## Setup
 
@@ -22,7 +22,7 @@ npm ci
 cp .env.example .env
 ```
 
-Fill in `.env`, confirm the LicenseChain connection, and start the bot:
+Put the bot API key in `LICENSECHAIN_API_KEY`, fill in the rest of `.env`, confirm the LicenseChain connection, and start the bot:
 
 ```bash
 npm run check
@@ -57,7 +57,7 @@ The bot uses Socket Mode, so it needs no public URL. Every action is a subcomman
 
 - Only `BOT_OWNER_ID` and the IDs in `ADMIN_USER_IDS` can run admin commands.
 - Other users are limited to 10 commands per minute.
-- The API key can manage every license in its app. Keep `.env` private and regenerate the key in the Dashboard if it leaks.
+- The bot API key can manage every license in its app, list your products, and read sales analytics. It cannot reach your balance or withdrawals. Keep `.env` private. If the key leaks, select **Revoke bot key** on the API Keys page, which also replaces the app's own API key.
 - Support tickets are stored in a local SQLite file at `data/bot.sqlite`. Back up that file if you need to keep them.
 - Checkout links open the hosted checkout page for your active products. Payments are handled there.
 
