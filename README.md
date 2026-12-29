@@ -35,9 +35,9 @@ The bot uses Socket Mode, so it needs no public URL. Every action is a subcomman
 
 | Command | What it does | Who can use it |
 | --- | --- | --- |
-| `/licensechain help` | Show available commands | Everyone |
+| `/licensechain help [command]` | Show available commands | Everyone |
 | `/licensechain validate <key>` | Check a license key for this app | Everyone |
-| `/licensechain buy` | Show checkout links for your active products | Everyone |
+| `/licensechain buy [product]` | Show checkout links for your active products | Everyone |
 | `/licensechain ticket <subject> <description>` | Open a support ticket | Everyone |
 | `/licensechain tickets` | List your tickets, or all open tickets for admins | Everyone |
 | `/licensechain viewticket <id>` | View a ticket | Everyone |
@@ -45,11 +45,11 @@ The bot uses Socket Mode, so it needs no public URL. Every action is a subcomman
 | `/licensechain license <key>` | Show license details | Admins |
 | `/licensechain licenses [page]` | List licenses | Admins |
 | `/licensechain create <plan> [email] [days]` | Create a license | Admins |
-| `/licensechain extend <key> <days>` | Extend a license | Admins |
+| `/licensechain extend <key> <days>` | Extend a license from its expiry date, or from today if expired | Admins |
 | `/licensechain update <key> <plan\|email> <value>` | Change a license plan or email | Admins |
 | `/licensechain revoke <key>` | Revoke a license | Admins |
 | `/licensechain activate <key>` | Reactivate a license | Admins |
-| `/licensechain analytics` | Show license and sales totals | Admins |
+| `/licensechain analytics` | Show app license totals and account sales | Admins |
 
 `plan` is one of `FREE`, `PRO`, `BUSINESS`, or `ENTERPRISE`. Checking a license from chat does not use a device seat.
 

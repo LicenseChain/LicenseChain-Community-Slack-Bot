@@ -9,7 +9,7 @@
       {
         "command": "/licensechain",
         "description": "Check and manage licenses",
-        "usage_hint": "help",
+        "usage_hint": "help [command]",
         "should_escape": false
       }
     ]
