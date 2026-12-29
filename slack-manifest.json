@@ -1,0 +1,23 @@
+{
+  "display_information": {
+    "name": "License Bot",
+    "description": "Check and manage LicenseChain licenses from Slack"
+  },
+  "features": {
+    "bot_user": { "display_name": "License Bot", "always_online": true },
+    "slash_commands": [
+      {
+        "command": "/licensechain",
+        "description": "Check and manage licenses",
+        "usage_hint": "help",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": { "scopes": { "bot": ["commands", "chat:write", "im:write"] } },
+  "settings": {
+    "socket_mode_enabled": true,
+    "org_deploy_enabled": false,
+    "token_rotation_enabled": false
+  }
+}

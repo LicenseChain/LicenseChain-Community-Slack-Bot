@@ -1,0 +1,20 @@
+{
+  "name": "licensechain-community-slack-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted Slack bot for checking and managing LicenseChain licenses",
+  "license": "MIT",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "check": "node --env-file-if-exists=.env src/check.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@licensechain/nodejs-sdk": "^1.0.3",
+    "@slack/bolt": "^4.7.3"
+  }
+}
