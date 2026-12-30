@@ -57,7 +57,7 @@ The bot uses Socket Mode, so it needs no public URL. Every action is a subcomman
 
 - Only `BOT_OWNER_ID` and the IDs in `ADMIN_USER_IDS` can run admin commands.
 - Other users are limited to 10 commands per minute.
-- The bot API key can manage every license in its app, list your products, and read sales analytics. It cannot reach your balance or withdrawals. Keep `.env` private. If the key leaks, select **Revoke bot key** on the API Keys page, which also replaces the app's own API key.
+- The bot API key can manage every license in its app, list your products, and read sales analytics. It cannot reach your balance or withdrawals. Keep `.env` private. If the key leaks, select **Revoke bot key** on the API Keys page. The app's own API key stays the same.
 - Support tickets are stored in a local SQLite file at `data/bot.sqlite`. Back up that file if you need to keep them.
 - Checkout links open the hosted checkout page for your active products. Payments are handled there.
 
